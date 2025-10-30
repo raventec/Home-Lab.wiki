@@ -1,11 +1,11 @@
 ## This is a list of hardware and what's running on it!
 
-**Proxmox Server**
-Host for all our servers using proxmox.
+**Proxmox Server**<br>
+Host for all our servers using proxmox.<br>
 
-**Hostname:** Something
-**Server Hardware:** 
-**RAM:** 
-**Operating System:** 
-**IP Addresses:** 
-**IPMI:** 
+**Hostname:** Something<br>
+**Server Hardware:** <br>
+**RAM:** <br>
+**Operating System:** <br>
+**IP Addresses:** <br>
+**IPMI:** <br>
