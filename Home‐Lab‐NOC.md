@@ -10,3 +10,20 @@ Host for all our servers using proxmox.<br>
 **Operating System:** Proxmox<br>
 **IP Addresses:** 192.168.40.51<br>
 **IPMI:** <br>
+
+**NAS**<br>
+Network Attached Storage<br>
+
+**Hostname:** Vanquish<br>
+**Server Hardware:** Synology DS720+<br>
+**IP Address:** 192.168.40.8<br>
+
+**Main PC**<br>
+Where all the work happens<br>
+
+**Hostname:** Ferrari<br>
+**Server Hardware:** Custom Build<br>
+**CPU:** 12th Gen Intel Core i5-12600K 3700Mhz 10 Core<br>
+**RAM:** 16GB<br>
+**Operating System:** Windows 11 Pro<br>
+**IP Addresses:** 192.168.40.112<br>
