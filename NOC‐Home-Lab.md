@@ -2,7 +2,6 @@
 
 **Proxmox Server**<br>
 Host for all our servers using proxmox.<br>
-
 **Hostname:** proxmox<br>
 **Server Hardware:** HP Z210<br>
 **CPU:** 4 x Intel(R) Xeon(R) CPU E31230 @ 3.20GHz (1 Socket)<br>
@@ -13,14 +12,12 @@ Host for all our servers using proxmox.<br>
 
 **NAS**<br>
 Network Attached Storage<br>
-
 **Hostname:** Vanquish<br>
 **Server Hardware:** Synology DS720+<br>
 **IP Address:** 192.168.40.8<br>
 
 **Main PC**<br>
 Where all the work happens<br>
-
 **Hostname:** Ferrari<br>
 **Server Hardware:** Custom Build<br>
 **CPU:** 12th Gen Intel Core i5-12600K 3700Mhz 10 Core<br>
