@@ -7,7 +7,7 @@ Host for all our servers using proxmox.<br>
 **CPU:** 4 x Intel(R) Xeon(R) CPU E31230 @ 3.20GHz (1 Socket)<br>
 **RAM:** 32GB<br>
 **Operating System:** Proxmox<br>
-**IP Addresses:** 192.168.40.51<br>
+**IP Addresses:** 192.168.40.10<br>
 **IPMI:** <br>
 
 **NAS**<br>
