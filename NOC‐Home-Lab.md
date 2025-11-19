@@ -24,3 +24,15 @@ Where all the work happens<br>
 **RAM:** 16GB<br>
 **Operating System:** Windows 11 Pro<br>
 **IP Addresses:** 192.168.40.112<br>
+
+**Firewall**<br>
+PfSense FW. DHCP server, HAProxy Server, Acme Certificate Server, VPN Server<br>
+**Hostname:** pfsense<br>
+**Server Hardware:** Netgate 1100<br>
+**IP Address:** 192.168.40.1<br>
+
+**DNS Server**<br>
+Provides DNS for the home<br>
+**Hostname:** adgaurd<br>
+**Server Hardware:** Raspberry Pi 2<br>
+**IP Address:** 192.168.40.5<br>
